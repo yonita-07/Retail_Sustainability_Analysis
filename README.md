@@ -32,7 +32,7 @@ This repository contains an end‑to‑end analytics workflow:
    * [Feature_Engineering_Retail.ipynb](notebooks/Feature_Engineering_Retail.ipynb)
    * [Project_Documentation.ipynb](notebooks/Project_Documentation.ipynb)
  * [powerbi](powerbi)
-     * [powerbi/Category-wise-dashboards](Category-wise-dashboards)
+     * [powerbi/Category-wise-dashboards](powerbi/Category-wise-dashboards)
         * [Category_Beauty.jpg](Category-wise-dashboard/Category_Beauty.jpg)
         * [Category_Clothing.jpg](Category-wise-dashboard/Category_Clothing.jpg)
         * [Category_Electronics.jpg](Category-wise-dashboard/Category_Electronics.jpg)
@@ -64,6 +64,7 @@ The project uses Python to create a **realistic synthetic retail dataset** with 
     - Waste contribution
     - Return probability
     - Revenue impact of sustainability performance
+      
 This makes the dataset suitable for experimentation, analytics practice, and dashboard-building without needing access to confidential real-world retail data.
 
 ### **2. Exploratory Data Analysis (EDA) & Feature Engineering**
