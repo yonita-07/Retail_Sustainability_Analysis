@@ -6,6 +6,7 @@ This project analyzes retail sales and sustainability performance across multipl
 - Emissions (per unit and total)
 - Waste
 - Product returns
+  
 The goal is to demonstrate how data science can support sustainability-focused decision making—a growing priority in modern retail and other businesses.
 
 ## Project Overview
