@@ -70,6 +70,7 @@ This makes the dataset suitable for experimentation, analytics practice, and das
 Located in:
 - notebooks/EDA_Retail_Sustainability.ipynb
 - notebooks/Feature_Engineering_Retail.ipynb
+  
 The analysis focuses on understanding both **commercial performance** and **environmental impact**.
 
 **Core EDA steps:**
