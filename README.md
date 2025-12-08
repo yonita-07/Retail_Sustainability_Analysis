@@ -97,7 +97,7 @@ The analysis focuses on understanding both **commercial performance** and **envi
   
 ### **3. Power BI Dashboard**
 - Located in: powerbi/Retail_Sustainability_Dashboard.pbix
-- Preview images in: powerbi/Category-wise Dashboards/
+- Preview images in: powerbi/Category-wise-dashboards/
 
 The Power BI dashboard transforms the analytical work into a **business-friendly interface**.
 
