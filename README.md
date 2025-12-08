@@ -1,4 +1,4 @@
-# Retail_Sustainability_Analysis
+# Retail Sustainability Analysis
 Quantifying retail sustainability with synthetic data, exploratory analysis, and an interactive Power BI dashboard.
 
 This project analyzes retail sales and sustainability performance across multiple product categories. It combines synthetic data generation in Python, Exploratory Data Analysis (EDA), feature engineering, and a Power BI dashboard to evaluate:
@@ -23,30 +23,24 @@ This repository contains an end‑to‑end analytics workflow:
 
 ## Repository Structure
 
-Retail_Sustainability_Analytics/
-│
-├── data/
-│   ├── synthetic_retail_sustainability_advanced.csv
-│   ├── data-cleaned_retail_sustainability.csv
-│
-├── notebooks/
-│   ├── EDA_Retail_Sustainability.ipynb
-│   ├── Feature_Engineering_Retail.ipynb
-│   └── Documentation_Retail_Sustainability.ipynb
-│
-├── powerbi/
-│   ├── Retail_Sustainability_Dashboard.pbix
-│   ├── Category-wise Dashboards/
-│       ├── Beauty.png
-│       ├── Clothing.png
-│       ├── Electronics.png
-│       ├── Home.png
-│       └── Sports.png
-│
-├── src/
-│   ├── generate_synthetic_data.py
-│
-└── README.md
+ * [data](data)
+   * [synthetic_retail_sustainability_advanced.csv](data/synthetic_retail_sustainability_advanced.csv)
+   * [cleaned_retail_sustainability.csv](data/cleaned_retail_sustainability.csv)
+ * [notebooks](notebooks)
+   * [EDA_Retail_Sustainability.ipynb](notebooks/EDA_Retail_Sustainability.ipynb)
+   * [Feature_Engineering_Retail.ipynb](notebooks/Feature_Engineering_Retail.ipynb)
+   * [Project_Documentation.ipynb](notebooks/Project_Documentation.ipynb)
+ * [powerbi](powerbi)
+   * [Category-wise-dashboards](Category-wise-dashboards)
+        * [Category_Beauty.jpg](Category-wise-dashboard/Category_Beauty.jpg)
+        * [Category_Clothing.jpg](Category-wise-dashboard/Category_Clothing.jpg)
+        * [Category_Electronics.jpg](Category-wise-dashboard/Category_Electronics.jpg)
+        * [Category_Home.jpg](Category-wise-dashboard/Category_Home.jpg)
+        * [Category_Sports.jpg](Category-wise-dashboard/Category_Sports.jpg)
+    * [Retail_Sustainability_Dashboard.pbix](powerbi/Retail_Sustainability_Dashboard.pbix)
+ * [src](src)
+   * [generate_synthetic_data.ipynb](src/generate_synthetic_data.ipynb)
+ * [README.md](README.md)
 
 ## Key Features
 ### **1. Synthetic Data Generation (Python)**
@@ -83,7 +77,6 @@ The analysis focuses on understanding both **commercial performance** and **envi
     - Waste
     - Returns
     - Emissions
-  
 - Category-wise performance comparison
 - Correlation analysis across:
     - Financial metrics (revenue, returns)
@@ -166,7 +159,30 @@ By integrating:
 - Power BI (for interactive visualizations and business-facing dashboards),
 the workflow is both analytically rigorous and accessible to non-technical stakeholders.
 
-## **Possible Extensions**
+## **Technical Skills Demonstrated**
+- **Programming & Data Handling**
+
+    - Python (Pandas, NumPy)
+    - Data cleaning and preprocessing
+    - Synthetic data generation for analytics use cases
+    - Feature engineering for custom KPIs (e.g., Sustainability Index)
+
+- **Analysis & Visualization**
+
+    - Exploratory Data Analysis (EDA) in Jupyter Notebook
+    - Statistical summaries and trend analysis
+    - Visualizations using Matplotlib and Seaborn (distributions, correlations, category comparisons)
+
+- **Business Intelligence & Dashboards**
+
+    - Power BI Desktop
+    - Building interactive dashboards with:
+        - KPI cards
+        - Bar charts, scatter plots
+        - Slicers (category, product)
+    - Designing metrics and visuals for non-technical stakeholders
+
+## **Future Work**
 This framework can be extended in several directions:
 
 - **Forecasting:**
@@ -181,19 +197,6 @@ This framework can be extended in several directions:
 - **Real-world integration:**
     - Replace or augment synthetic data with real retail datasets.
 
-## **Technologies Used**
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Jupyter Notebook
 
-EDA and feature engineering
-Documentation of analysis steps
-Power BI Desktop
 
-Interactive dashboards and KPIs
-Category-wise comparisons and slicers
-Version Control
 
